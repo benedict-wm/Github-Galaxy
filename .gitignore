@@ -1,0 +1,22 @@
+# Dependencies
+node_modules/
+
+# Production build
+dist/
+
+# Environment variables
+.env
+.env.*
+!.env.example
+
+# Local fetch resume state
+scripts/.fetch-state*.json
+
+# Legacy unused monolithic dataset (app loads 2-tier meta.json + stars-compact.json + topics/*.json)
+public/data/repos.json
+
+# Logs & OS junk
+*.log
+npm-debug.log*
+.DS_Store
+Thumbs.db
